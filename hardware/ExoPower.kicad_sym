@@ -1,0 +1,1708 @@
+(kicad_symbol_lib
+  (version 20250114)
+  (generator "pdb_power_redesign_20261102")
+  (symbol "BQ77915_PW24"
+    (pin_names
+      (offset .508)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "BQ77915_PW24"
+      (at 0 -20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "ki_fp_filters" "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (symbol "BQ77915_PW24_0_1"
+      (rectangle
+        (start -10.16 16.51)
+        (end 10.16 -16.51)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "BQ77915_PW24_1_1"
+      (pin power_in line
+        (at -15.24 13.97 0)
+        (length 5.08)
+        (name "VDD"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin power_out line
+        (at -15.24 11.43 0)
+        (length 5.08)
+        (name "AVDD"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -15.24 8.89 0)
+        (length 5.08)
+        (name "VC5"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -15.24 6.35 0)
+        (length 5.08)
+        (name "VC4"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -15.24 3.81 0)
+        (length 5.08)
+        (name "VC3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "5"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -15.24 1.27 0)
+        (length 5.08)
+        (name "VC2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "6"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -15.24 -1.27 0)
+        (length 5.08)
+        (name "VC1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "7"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -15.24 -3.81 0)
+        (length 5.08)
+        (name "VC0"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "8"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at -15.24 -6.35 0)
+        (length 5.08)
+        (name "VSS"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "9"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -15.24 -8.89 0)
+        (length 5.08)
+        (name "SRP"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "10"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -15.24 -11.43 0)
+        (length 5.08)
+        (name "SRN"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "11"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin output line
+        (at -15.24 -13.97 0)
+        (length 5.08)
+        (name "DSG"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "12"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin output line
+        (at 15.24 13.97 180)
+        (length 5.08)
+        (name "CHG"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "13"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 15.24 11.43 180)
+        (length 5.08)
+        (name "LD"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "14"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin output line
+        (at 15.24 8.89 180)
+        (length 5.08)
+        (name "LPWR"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "15"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 15.24 6.35 180)
+        (length 5.08)
+        (name "CBI"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "16"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 15.24 3.81 180)
+        (length 5.08)
+        (name "OCDP"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "17"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 15.24 1.27 180)
+        (length 5.08)
+        (name "TS"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "18"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin output line
+        (at 15.24 -1.27 180)
+        (length 5.08)
+        (name "VTB"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "19"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 15.24 -3.81 180)
+        (length 5.08)
+        (name "CCFG"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "20"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin output line
+        (at 15.24 -6.35 180)
+        (length 5.08)
+        (name "CBO"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "21"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 15.24 -8.89 180)
+        (length 5.08)
+        (name "PRES"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "22"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 15.24 -11.43 180)
+        (length 5.08)
+        (name "CTRC"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "23"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 15.24 -13.97 180)
+        (length 5.08)
+        (name "CTRD"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "24"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "TPS2490_DGS10"
+    (pin_names
+      (offset .508)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "TPS2490_DGS10"
+      (at 0 -20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "ki_fp_filters" "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (symbol "TPS2490_DGS10_0_1"
+      (rectangle
+        (start -10.16 7.619999999999999)
+        (end 10.16 -7.619999999999999)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "TPS2490_DGS10_1_1"
+      (pin input line
+        (at -15.24 5.08 0)
+        (length 5.08)
+        (name "EN"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin power_out line
+        (at -15.24 2.54 0)
+        (length 5.08)
+        (name "VREF"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at -15.24 0.0 0)
+        (length 5.08)
+        (name "PROG"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -15.24 -2.54 0)
+        (length 5.08)
+        (name "TIMER"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at -15.24 -5.08 0)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "5"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin open_collector line
+        (at 15.24 5.08 180)
+        (length 5.08)
+        (name "PG"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "6"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 15.24 2.54 180)
+        (length 5.08)
+        (name "OUT"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "7"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin output line
+        (at 15.24 0.0 180)
+        (length 5.08)
+        (name "GATE"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "8"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin input line
+        (at 15.24 -2.54 180)
+        (length 5.08)
+        (name "SENSE"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "9"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin power_in line
+        (at 15.24 -5.08 180)
+        (length 5.08)
+        (name "VCC"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "10"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "Power_2Pin"
+    (pin_names
+      (offset .508)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "Power_2Pin"
+      (at 0 -20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "ki_fp_filters" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (symbol "Power_2Pin_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 10.16 -5.08)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Power_2Pin_1_1"
+      (pin passive line
+        (at -15.24 0.0 0)
+        (length 5.08)
+        (name "POS"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 15.24 0.0 180)
+        (length 5.08)
+        (name "NEG"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "Balance_4Pin"
+    (pin_names
+      (offset .508)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "Balance_4Pin"
+      (at 0 -20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "ki_fp_filters" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (symbol "Balance_4Pin_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 10.16 -5.08)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Balance_4Pin_1_1"
+      (pin passive line
+        (at -15.24 1.27 0)
+        (length 5.08)
+        (name "CELL0"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -15.24 -1.27 0)
+        (length 5.08)
+        (name "CELL1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 15.24 1.27 180)
+        (length 5.08)
+        (name "CELL2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 15.24 -1.27 180)
+        (length 5.08)
+        (name "CELL3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "Power_4Pin"
+    (pin_names
+      (offset .508)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "Power_4Pin"
+      (at 0 -20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "ExoFOC_Custom:Molex_Mega-Fit_76825-0004_2x02_P5.70mm_Horizontal"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "ki_fp_filters" "ExoFOC_Custom:Molex_Mega-Fit_76825-0004_2x02_P5.70mm_Horizontal"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (symbol "Power_4Pin_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 10.16 -5.08)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Power_4Pin_1_1"
+      (pin passive line
+        (at -15.24 1.27 0)
+        (length 5.08)
+        (name "POS1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -15.24 -1.27 0)
+        (length 5.08)
+        (name "POS2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 15.24 1.27 180)
+        (length 5.08)
+        (name "NEG1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 15.24 -1.27 180)
+        (length 5.08)
+        (name "NEG2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "Fuse_2Pin"
+    (pin_names
+      (offset .508)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "Fuse_2Pin"
+      (at 0 -20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "ki_fp_filters" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (symbol "Fuse_2Pin_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 10.16 -5.08)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Fuse_2Pin_1_1"
+      (pin passive line
+        (at -15.24 0.0 0)
+        (length 5.08)
+        (name "IN"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 15.24 0.0 180)
+        (length 5.08)
+        (name "OUT"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "NMOS_GDS"
+    (pin_names
+      (offset .508)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "NMOS_GDS"
+      (at 0 -20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "Package_TO_SOT_THT:TO-247-3_Vertical"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "ki_fp_filters" "Package_TO_SOT_THT:TO-247-3_Vertical"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (symbol "NMOS_GDS_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 10.16 -5.08)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "NMOS_GDS_1_1"
+      (pin input line
+        (at -15.24 1.27 0)
+        (length 5.08)
+        (name "G"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -15.24 -1.27 0)
+        (length 5.08)
+        (name "D"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 15.24 1.27 180)
+        (length 5.08)
+        (name "S"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "STPS60L60CW"
+    (pin_names
+      (offset .508)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "STPS61L60CW"
+      (at 0 -20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "Package_TO_SOT_THT:TO-247-3_Vertical"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "ki_fp_filters" "Package_TO_SOT_THT:TO-247-3_Vertical"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (symbol "STPS60L60CW_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 10.16 -5.08)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "STPS60L60CW_1_1"
+      (pin passive line
+        (at -15.24 1.27 0)
+        (length 5.08)
+        (name "A1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -15.24 -1.27 0)
+        (length 5.08)
+        (name "K"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 15.24 1.27 180)
+        (length 5.08)
+        (name "A2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "AQY410EH_NC"
+    (pin_names
+      (offset .508)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "AQY410EH_NC"
+      (at 0 -20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "Package_DIP:DIP-4_W7.62mm"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "ki_fp_filters" "Package_DIP:DIP-4_W7.62mm"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (symbol "AQY410EH_NC_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 10.16 -5.08)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "AQY410EH_NC_1_1"
+      (pin passive line
+        (at -15.24 1.27 0)
+        (length 5.08)
+        (name "LED_A"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at -15.24 -1.27 0)
+        (length 5.08)
+        (name "LED_K"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 15.24 1.27 180)
+        (length 5.08)
+        (name "NC1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "3"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 15.24 -1.27 180)
+        (length 5.08)
+        (name "NC2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "4"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+  (symbol "Thermistor_2Pin"
+    (pin_names
+      (offset .508)
+    )
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Value" "Thermistor_2Pin"
+      (at 0 -20 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+    )
+    (property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (property "ki_fp_filters" "JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1 1)
+        )
+      )
+      (hide yes)
+    )
+    (symbol "Thermistor_2Pin_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 10.16 -5.08)
+        (stroke
+          (width .254)
+          (type default)
+        )
+        (fill
+          (type background)
+        )
+      )
+    )
+    (symbol "Thermistor_2Pin_1_1"
+      (pin passive line
+        (at -15.24 0.0 0)
+        (length 5.08)
+        (name "TS"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "1"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+      (pin passive line
+        (at 15.24 0.0 180)
+        (length 5.08)
+        (name "LOCAL_REF"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+        (number "2"
+          (effects
+            (font
+              (size 0.9 0.9)
+            )
+          )
+        )
+      )
+    )
+  )
+)

@@ -1,0 +1,15 @@
+(version 1)
+(rule "JLC multilayer 2oz copper" (constraint clearance (min 0.16mm)) (constraint track_width (min 0.16mm)))
+(rule "JLC via drill clearance" (constraint hole_clearance (min 0.20mm)))
+(rule "JLC PTH clearance" (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'") (constraint hole_clearance (min 0.30mm)) (constraint annular_width (min 0.254mm)))
+(rule "JLC drilled pad spacing" (condition "A.Type == 'Pad' && B.Type == 'Pad'") (constraint hole_to_hole (min 0.45mm)))
+(rule "JLC via minimum" (condition "A.Type == 'Via'") (constraint hole_size (min 0.30mm)) (constraint annular_width (min 0.05mm)))
+
+
+(rule "Power conductor widths"
+  (constraint track_width (min 8mm))
+  (condition "A.NetClass == 'PDB_POWER'"))
+(rule "General 0.16 mm clearance"
+  (constraint clearance (min 0.16mm)))
+(rule "Minimum drill 0.30 mm"
+  (constraint hole_size (min 0.30mm)))
